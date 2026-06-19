@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Livia 💖</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Corações flutuantes de fundo -->
+  <div class="hearts-bg" id="heartsBg"></div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="kitty-decoration left">
+      <svg viewBox="0 0 80 80" width="80" height="80" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="40" cy="48" rx="30" ry="26" fill="#fff" stroke="#ffb7c5" stroke-width="2"/>
+        <ellipse cx="22" cy="26" rx="10" ry="14" fill="#fff" stroke="#ffb7c5" stroke-width="2"/>
+        <ellipse cx="58" cy="26" rx="10" ry="14" fill="#fff" stroke="#ffb7c5" stroke-width="2"/>
+        <ellipse cx="26" cy="24" rx="5" ry="8" fill="#ffb7c5"/>
+        <ellipse cx="54" cy="24" rx="5" ry="8" fill="#ffb7c5"/>
+        <circle cx="32" cy="50" r="4" fill="#333"/>
+        <circle cx="48" cy="50" r="4" fill="#333"/>
+        <ellipse cx="40" cy="57" rx="5" ry="3" fill="#ffb7c5"/>
+        <line x1="20" y1="52" x2="5" y2="48" stroke="#333" stroke-width="1.5"/>
+        <line x1="20" y1="55" x2="5" y2="55" stroke="#333" stroke-width="1.5"/>
+        <line x1="20" y1="58" x2="5" y2="62" stroke="#333" stroke-width="1.5"/>
+        <line x1="60" y1="52" x2="75" y2="48" stroke="#333" stroke-width="1.5"/>
+        <line x1="60" y1="55" x2="75" y2="55" stroke="#333" stroke-width="1.5"/>
+        <line x1="60" y1="58" x2="75" y2="62" stroke="#333" stroke-width="1.5"/>
+        <!-- lacinho vermelho -->
+        <ellipse cx="55" cy="32" rx="9" ry="5" fill="#ff4d6d" transform="rotate(-15 55 32)"/>
+        <ellipse cx="66" cy="28" rx="9" ry="5" fill="#ff4d6d" transform="rotate(-15 66 28)"/>
+        <circle cx="60" cy="30" r="4" fill="#c9003a"/>
+      </svg>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-sub">✨ Uma mensagem especial para ✨</p>
+      <h1 class="hero-title">Livia</h1>
+      <div class="big-heart" id="bigHeart">💖</div>
+      <p class="hero-phrase">Você é tudo que existe de mais bonito no meu mundo</p>
+      <button class="hero-btn" onclick="document.getElementById('gallery').scrollIntoView({behavior:'smooth'})">Ver tudo que te amo ↓</button>
+    </div>
+
+    <div class="kitty-decoration right">
+      <svg viewBox="0 0 80 80" width="80" height="80" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="40" cy="48" rx="30" ry="26" fill="#fff" stroke="#ffb7c5" stroke-width="2"/>
+        <ellipse cx="22" cy="26" rx="10" ry="14" fill="#fff" stroke="#ffb7c5" stroke-width="2"/>
+        <ellipse cx="58" cy="26" rx="10" ry="14" fill="#fff" stroke="#ffb7c5" stroke-width="2"/>
+        <ellipse cx="26" cy="24" rx="5" ry="8" fill="#ffb7c5"/>
+        <ellipse cx="54" cy="24" rx="5" ry="8" fill="#ffb7c5"/>
+        <circle cx="32" cy="50" r="4" fill="#333"/>
+        <circle cx="48" cy="50" r="4" fill="#333"/>
+        <ellipse cx="40" cy="57" rx="5" ry="3" fill="#ffb7c5"/>
+        <line x1="20" y1="52" x2="5" y2="48" stroke="#333" stroke-width="1.5"/>
+        <line x1="20" y1="55" x2="5" y2="55" stroke="#333" stroke-width="1.5"/>
+        <line x1="20" y1="58" x2="5" y2="62" stroke="#333" stroke-width="1.5"/>
+        <line x1="60" y1="52" x2="75" y2="48" stroke="#333" stroke-width="1.5"/>
+        <line x1="60" y1="55" x2="75" y2="55" stroke="#333" stroke-width="1.5"/>
+        <line x1="60" y1="58" x2="75" y2="62" stroke="#333" stroke-width="1.5"/>
+        <ellipse cx="25" cy="32" rx="9" ry="5" fill="#ff4d6d" transform="rotate(15 25 32)"/>
+        <ellipse cx="14" cy="28" rx="9" ry="5" fill="#ff4d6d" transform="rotate(15 14 28)"/>
+        <circle cx="20" cy="30" r="4" fill="#c9003a"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- GALERIA DE FOTOS -->
+  <section class="gallery" id="gallery">
+    <h2 class="section-title">📸 Momentos com você</h2>
+    <p class="section-sub">Cada foto guarda um pedacinho do meu coração</p>
+
+    <div class="cards-grid">
+
+      <div class="photo-card" data-delay="0">
+        <div class="bow-top">
+          <svg viewBox="0 0 100 40" width="80" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="30" cy="20" rx="28" ry="16" fill="#ff85a1"/>
+            <ellipse cx="70" cy="20" rx="28" ry="16" fill="#ff85a1"/>
+            <circle cx="50" cy="20" r="10" fill="#c9003a"/>
+          </svg>
+        </div>
+        <div class="photo-frame">
+          <img src="livia 2.png" alt="Livia" />
+        </div>
+        <div class="card-text">
+          <h3>Olhos que brilham ✨</h3>
+          <p>Quando você sorri, o mundo inteiro para e te admira. Seus olhos têm um brilho que eu nunca vi em ninguém — é como se a estrela mais linda do céu tivesse pousado em você.</p>
+        </div>
+        <div class="card-hearts">💕 💕 💕</div>
+      </div>
+
+      <div class="photo-card" data-delay="100">
+        <div class="bow-top">
+          <svg viewBox="0 0 100 40" width="80" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="30" cy="20" rx="28" ry="16" fill="#e8b4d4"/>
+            <ellipse cx="70" cy="20" rx="28" ry="16" fill="#e8b4d4"/>
+            <circle cx="50" cy="20" r="10" fill="#9e2e6e"/>
+          </svg>
+        </div>
+        <div class="photo-frame">
+          <img src="livia 3.png" alt="Livia" />
+        </div>
+        <div class="card-text">
+          <h3>Lindeza do meu coração 🌸</h3>
+          <p>Não existe nenhum filtro no mundo que faça jus à sua beleza. Você é naturalmente perfeita — do jeito que ri, do jeito que fala, do jeito que existe.</p>
+        </div>
+        <div class="card-hearts">🌸 💖 🌸</div>
+      </div>
+
+      <div class="photo-card" data-delay="200">
+        <div class="bow-top">
+          <svg viewBox="0 0 100 40" width="80" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="30" cy="20" rx="28" ry="16" fill="#ffd6e0"/>
+            <ellipse cx="70" cy="20" rx="28" ry="16" fill="#ffd6e0"/>
+            <circle cx="50" cy="20" r="10" fill="#ff4d6d"/>
+          </svg>
+        </div>
+        <div class="photo-frame">
+          <img src="livia 4.jpeg" alt="Livia" />
+        </div>
+        <div class="card-text">
+          <h3>A mais especial de todas 💝</h3>
+          <p>Você carrega uma luz que aquece qualquer ambiente. Onde você chega, as coisas ficam melhores — a conversa, o dia, a vida. Você transforma tudo ao seu redor.</p>
+        </div>
+        <div class="card-hearts">💝 ⭐ 💝</div>
+      </div>
+
+      <div class="photo-card" data-delay="300">
+        <div class="bow-top">
+          <svg viewBox="0 0 100 40" width="80" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="30" cy="20" rx="28" ry="16" fill="#ff85a1"/>
+            <ellipse cx="70" cy="20" rx="28" ry="16" fill="#ff85a1"/>
+            <circle cx="50" cy="20" r="10" fill="#c9003a"/>
+          </svg>
+        </div>
+        <div class="photo-frame">
+          <img src="livia 5.png" alt="Livia" />
+        </div>
+        <div class="card-text">
+          <h3>Minha pessoa favorita 🎀</h3>
+          <p>De todas as pessoas que já existiram e vão existir, eu teria te escolhido do mesmo jeito — mil vezes, em qualquer vida. Você é minha escolha favorita todos os dias.</p>
+        </div>
+        <div class="card-hearts">🎀 💞 🎀</div>
+      </div>
+
+      <div class="photo-card" data-delay="400">
+        <div class="bow-top">
+          <svg viewBox="0 0 100 40" width="80" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="30" cy="20" rx="28" ry="16" fill="#e8b4d4"/>
+            <ellipse cx="70" cy="20" rx="28" ry="16" fill="#e8b4d4"/>
+            <circle cx="50" cy="20" r="10" fill="#9e2e6e"/>
+          </svg>
+        </div>
+        <div class="photo-frame">
+          <img src="livia 6.png" alt="Livia" />
+        </div>
+        <div class="card-text">
+          <h3>Você completa tudo 🌟</h3>
+          <p>Tem coisas na vida que a gente não consegue explicar direito — e é assim que eu sinto por você. Uma sensação que vai além das palavras, que mora dentro do peito e não sai.</p>
+        </div>
+        <div class="card-hearts">🌟 💗 🌟</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SEÇÃO DE MOTIVOS -->
+  <section class="reasons">
+    <h2 class="section-title">Por que eu te amo?</h2>
+    <p class="section-sub">Deixa eu contar só alguns dos infinitos motivos...</p>
+    <div class="reasons-grid" id="reasonsGrid"></div>
+  </section>
+
+  <!-- CARTA DE AMOR -->
+  <section class="letter">
+    <div class="letter-paper">
+      <div class="letter-header">
+        <span>💌</span>
+        <h2>Uma carta para você</h2>
+        <span>💌</span>
+      </div>
+      <div class="letter-body">
+        <p>Minha linda <strong>Livia</strong>,</p>
+        <p>Existem coisas no mundo que não cabem em palavras — e o que eu sinto por você é uma delas. Mas vou tentar, porque você merece saber.</p>
+        <p>Você é a pessoa que faz os dias cinzas ficarem coloridos. Quando você está por perto, tudo parece mais leve, mais bonito, mais cheio de sentido. Seu sorriso é o melhor lugar do mundo.</p>
+        <p>Eu admiro cada parte de você: a sua inteligência, a sua sensibilidade, a sua garra. O jeito que você cuida das pessoas, o jeito que você ri de barriga — tudo em você me encanta profundamente.</p>
+        <p>Você não é só linda por fora (e você é <em>muito</em> linda). Você tem uma beleza que vem de dentro, que ilumina cada sala que você entra. É impossível te ignorar, impossível não se apaixonar.</p>
+        <p>Obrigado por existir. Obrigado por ser exatamente você.</p>
+        <p class="letter-signature">Com todo o amor do mundo 💖<br><strong>Para sempre seu</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="stars-row" id="starsRow"></div>
+    <div class="footer-kitty">
+      <svg viewBox="0 0 60 60" width="60" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="30" cy="38" rx="22" ry="19" fill="#fff" stroke="#ffb7c5" stroke-width="1.5"/>
+        <ellipse cx="16" cy="20" rx="8" ry="11" fill="#fff" stroke="#ffb7c5" stroke-width="1.5"/>
+        <ellipse cx="44" cy="20" rx="8" ry="11" fill="#fff" stroke="#ffb7c5" stroke-width="1.5"/>
+        <ellipse cx="19" cy="19" rx="4" ry="6" fill="#ffb7c5"/>
+        <ellipse cx="41" cy="19" rx="4" ry="6" fill="#ffb7c5"/>
+        <circle cx="24" cy="39" r="3" fill="#333"/>
+        <circle cx="36" cy="39" r="3" fill="#333"/>
+        <ellipse cx="30" cy="44" rx="4" ry="2.5" fill="#ffb7c5"/>
+        <line x1="14" y1="41" x2="2" y2="38" stroke="#333" stroke-width="1"/>
+        <line x1="14" y1="44" x2="2" y2="44" stroke="#333" stroke-width="1"/>
+        <line x1="46" y1="41" x2="58" y2="38" stroke="#333" stroke-width="1"/>
+        <line x1="46" y1="44" x2="58" y2="44" stroke="#333" stroke-width="1"/>
+        <ellipse cx="41" cy="24" rx="7" ry="4" fill="#ff4d6d" transform="rotate(-15 41 24)"/>
+        <ellipse cx="50" cy="21" rx="7" ry="4" fill="#ff4d6d" transform="rotate(-15 50 21)"/>
+        <circle cx="45" cy="22" r="3" fill="#c9003a"/>
+      </svg>
+    </div>
+    <p class="footer-text">Feito com todo o amor do mundo para a <strong>Livia</strong> 💖</p>
+    <p class="footer-sub">Você merece o universo inteiro ✨</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
